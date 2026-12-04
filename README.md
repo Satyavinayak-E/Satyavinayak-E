@@ -22,12 +22,10 @@
 ## 👨‍💻 About Me
 
 ```yaml
-role:           Cloud & DevOps Engineer @ Movate Technologies
-focus:          Automation • Performance • Security • Monitoring
-passion:        GCP, Terraform, CI/CD, Infrastructure Design
-certifications: GCP Professional Cloud Architect • GCP Associate Cloud Engineer
-learning:       AI for DevOps
-motto:          "Automate like a lazy genius, secure like a paranoid hacker."
+role:     Cloud & DevOps Engineer @ Movate Technologies
+focus:    Automation • Performance • Security • Monitoring
+passion:  GCP, Terraform, CI/CD, Infrastructure Design
+learning: AI for DevOps
 ```
 
 I build and manage cloud-native infrastructure with a focus on **automation, reliability, and security** — and I'm always looking for ways to make operations smarter, faster, and a little more hands-off. 🚀
@@ -37,13 +35,19 @@ I build and manage cloud-native infrastructure with a focus on **automation, rel
 ## 🏅 Certifications
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GCP-Professional%20Cloud%20Architect-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP PCA"/>
-  <img src="https://img.shields.io/badge/GCP-Associate%20Cloud%20Engineer-34A853?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP ACE"/>
+  <a href="https://www.credly.com/badges/abb67aaa-7bee-4858-840b-59828fc85204/public_url">
+    <img src="https://img.shields.io/badge/GCP-Professional%20Cloud%20Architect-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP PCA"/>
+  </a>
+  <a href="https://www.credly.com/badges/7f89b9c1-d954-4000-b7c3-57365cf17cf2/public_url">
+    <img src="https://img.shields.io/badge/GCP-Associate%20Cloud%20Engineer-34A853?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP ACE"/>
+  </a>
 </p>
 
 ---
 
 ## 🔭 Currently
+
+<div align="center">
 
 | | |
 |:--|:--|
@@ -51,6 +55,35 @@ I build and manage cloud-native infrastructure with a focus on **automation, rel
 | 🌱 **Learning** | AI for DevOps |
 | 💬 **Ask me about** | GCP, Terraform, Kubernetes/GKE, CI/CD, monitoring |
 | ⚡ **Fun fact** | I'd rather automate a task once than do it twice |
+
+</div>
+
+---
+
+## ⚡ What I Do Best
+
+<div align="center">
+
+<table>
+  <tr>
+    <td>☁️ <b>GCP Cloud Infrastructure</b><br/>Multi-environment(Prod, QA, UAT, Dev & Pre-prod) setups</td>
+    <td>🏗️ <b>Infrastructure as Code</b><br/>Terraform modules, ~30% faster provisioning</td>
+  </tr>
+  <tr>
+    <td>⚙️ <b>CI/CD Automation</b><br/>Jenkins, GitHub, GitLab, ~40% shorter release cycles</td>
+    <td>📦 <b>Containers & Kubernetes</b><br/>Docker, GKE support, pod crash troubleshooting</td>
+  </tr>
+  <tr>
+    <td>📈 <b>Monitoring</b><br/>Cloud Monitoring, New Relic, Grafana</td>
+    <td>🐍 <b>Python Automation</b><br/>Cleanup, IAM audits, bulk tasks</td>
+  </tr>
+  <tr>
+    <td>🔐 <b>Security</b><br/>IAM least-privilege, Wiz</td>
+    <td>🛠️ <b>Incident Response</b><br/>RCA, production support</td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
@@ -60,37 +93,16 @@ I build and manage cloud-native infrastructure with a focus on **automation, rel
 
 | | |
 |:--|:--|
-| **☁️ Cloud** | <img src="https://skillicons.dev/icons?i=gcp,aws" /> |
+| **☁️ Cloud** | <img src="https://skillicons.dev/icons?i=gcp,aws,azure" /> |
 | **🏗️ IaC** | <img src="https://skillicons.dev/icons?i=terraform" /> |
+| **⚙️ CI/CD** | <img src="https://skillicons.dev/icons?i=jenkins,github,gitlab" /> |
 | **📦 Containers & Orchestration** | <img src="https://skillicons.dev/icons?i=docker,kubernetes" /> |
-| **💻 Scripting & Languages** | <img src="https://skillicons.dev/icons?i=bash,py" /> |
+| **📈 Monitoring** | <img src="https://skillicons.dev/icons?i=grafana,prometheus" /> ![New Relic](https://img.shields.io/badge/New_Relic-008C99?style=flat-square&logo=newrelic&logoColor=white) ![Elastic](https://img.shields.io/badge/ELK-005571?style=flat-square&logo=elastic&logoColor=white) |
+| **💻 Scripting & OS** | <img src="https://skillicons.dev/icons?i=bash,py,linux" /> |
 | **🗄️ Data & Reporting** | <img src="https://skillicons.dev/icons?i=postgres" /> ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white) ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) |
-| **🔐 IT Ops & Security** | ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![ServiceNow](https://img.shields.io/badge/ServiceNow-1BB55C?style=flat-square&logo=servicenow&logoColor=white) ![DNS](https://img.shields.io/badge/DNS-FF6F00?style=flat-square&logo=cloudflare&logoColor=white) ![DHCP](https://img.shields.io/badge/DHCP-228B22?style=flat-square) ![IP Addressing](https://img.shields.io/badge/IP_Addressing-0000FF?style=flat-square&logo=cisco&logoColor=white) ![Security](https://img.shields.io/badge/Security_%26_Compliance-8B0000?style=flat-square) |
+| **🔐 IT Ops & Security** | ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![ServiceNow](https://img.shields.io/badge/ServiceNow-1BB55C?style=flat-square&logo=servicenow&logoColor=white) ![Wiz](https://img.shields.io/badge/Wiz-0054FF?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-FF6F00?style=flat-square&logo=cloudflare&logoColor=white) ![DHCP](https://img.shields.io/badge/DHCP-228B22?style=flat-square) ![IP Addressing](https://img.shields.io/badge/IP_Addressing-0000FF?style=flat-square&logo=cisco&logoColor=white) ![Security](https://img.shields.io/badge/Security_%26_Compliance-8B0000?style=flat-square) |
 
 </div>
-
----
-
-## 🤝 I'm Looking to Collaborate On
-
-<table>
-  <tr>
-    <td>🔧 Reliable, scalable <b>SRE tools & automation</b></td>
-    <td>📈 <b>Monitoring, alerting & incident response</b></td>
-  </tr>
-  <tr>
-    <td>🛠️ <b>Infrastructure as Code</b> for scale & reliability</td>
-    <td>⚙️ <b>CI/CD pipelines</b> with SRE best practices</td>
-  </tr>
-  <tr>
-    <td>🔐 <b>Security & compliance automation</b></td>
-    <td>📊 Performance tuning & capacity planning</td>
-  </tr>
-  <tr>
-    <td>🚀 Container reliability (<b>Kubernetes, GKE</b>)</td>
-    <td>🤖 <b>Chaos engineering</b> & failure testing</td>
-  </tr>
-</table>
 
 ---
 
