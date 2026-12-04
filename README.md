@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,14,18,24&text=Satya%20Vinayak&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20SRE%20Enthusiast&descSize=20&descAlignY=58&animation=fadeIn" alt="banner"/>
+  <img width="100%" src="./assets/banner.svg" alt="Satya Vinayak banner"/>
 </p>
 
 <!-- Typing animation -->
@@ -22,14 +22,35 @@
 ## 👨‍💻 About Me
 
 ```yaml
-role:     Cloud & DevOps Engineer @ Movate Technologies
-focus:    Automation • Performance • Security • Monitoring
-passion:  GCP, Terraform, CI/CD, Infrastructure Design
-learning: GCP Associate Cloud Engineer (in progress) + AI for DevOps
-motto:    "Automate like a lazy genius, secure like a paranoid hacker."
+role:           Cloud & DevOps Engineer @ Movate Technologies
+focus:          Automation • Performance • Security • Monitoring
+passion:        GCP, Terraform, CI/CD, Infrastructure Design
+certifications: GCP Professional Cloud Architect • GCP Associate Cloud Engineer
+learning:       AI for DevOps
+motto:          "Automate like a lazy genius, secure like a paranoid hacker."
 ```
 
 I build and manage cloud-native infrastructure with a focus on **automation, reliability, and security** — and I'm always looking for ways to make operations smarter, faster, and a little more hands-off. 🚀
+
+---
+
+## 🏅 Certifications
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GCP-Professional%20Cloud%20Architect-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP PCA"/>
+  <img src="https://img.shields.io/badge/GCP-Associate%20Cloud%20Engineer-34A853?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP ACE"/>
+</p>
+
+---
+
+## 🔭 Currently
+
+| | |
+|:--|:--|
+| 🔨 **Working on** | Cloud automation, CI/CD and reliability on GCP |
+| 🌱 **Learning** | AI for DevOps |
+| 💬 **Ask me about** | GCP, Terraform, Kubernetes/GKE, CI/CD, monitoring |
+| ⚡ **Fun fact** | I'd rather automate a task once than do it twice |
 
 ---
 
@@ -76,8 +97,8 @@ I build and manage cloud-native infrastructure with a focus on **automation, rel
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Satyavinayak-E&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satyavinayak-E&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="top languages"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages"/>
 </p>
 
 <p align="center">
@@ -118,7 +139,7 @@ I build and manage cloud-native infrastructure with a focus on **automation, rel
   <i>⚡ "Automate like a lazy genius, secure like a paranoid hacker." — Me 😄</i>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,14,18,24&section=footer" alt="footer"/>
+<img width="100%" src="./assets/footer.svg" alt="footer"/>
 
 <!---
 Satyavinayak-E/Satyavinayak-E is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
